@@ -26,7 +26,7 @@ variables:
 - name: AGENT_BINARY_NAME
   value: 'test-report-agent'
 - name: AGENT_BINARY_URL
-  value: 'https://github.com/hu-it/pt8n_ado_t_test_agent_binary/releases/download/v0.0.1/test-report-agent'
+  value: 'https://github.com/PowerMation/pt8n-test-agent/releases/download/v0.0.1/test-report-agent'
 
 - name: ROOT_PROJECT_DIR
   value: '.'
